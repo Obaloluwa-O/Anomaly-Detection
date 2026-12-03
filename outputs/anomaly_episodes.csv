@@ -1,0 +1,24 @@
+start,end,metric,dimension,segment,direction,flags,peak_z
+2026-10-14,2026-10-21,failure: BVN Verification,channel,Mobile App,up,10,8.0
+2026-10-14,2026-10-14,failure: BVN Verification,branch,Ibadan,up,1,6.9
+2026-10-14,2026-10-20,failure: BVN Verification,overall,All,up,7,6.7
+2026-07-23,2026-07-23,failure: Phone OTP Verification,branch,Ibadan,up,1,6.1
+2026-10-17,2026-10-17,failure: Phone OTP Verification,branch,Port Harcourt,up,1,6.0
+2026-11-18,2026-11-18,failure: Employment & Income Details,branch,Ibadan,up,1,5.9
+2026-08-29,2026-08-29,failure: Phone OTP Verification,branch,Lekki,up,1,5.4
+2026-07-08,2026-07-09,failure: Disbursement,branch,Ikeja,up,2,4.8
+2026-09-16,2026-09-16,failure: Phone OTP Verification,channel,USSD,up,1,4.7
+2026-09-11,2026-09-11,failure: Phone OTP Verification,channel,Mobile App,up,1,4.6
+2026-08-31,2026-08-31,failure: BVN Verification,channel,Web,up,1,4.5
+2026-06-29,2026-06-30,failure: Disbursement,channel,Mobile App,up,2,4.5
+2026-10-28,2026-10-28,failure: Phone OTP Verification,branch,Kaduna,up,1,4.5
+2026-07-10,2026-07-11,failure: Phone OTP Verification,channel,Web,up,2,4.4
+2026-11-29,2026-11-29,applications,channel,Agent-Assisted,up,1,4.4
+2026-11-20,2026-11-20,applications,branch,Ilorin,up,1,4.3
+2026-08-28,2026-08-28,failure: Employment & Income Details,branch,Port Harcourt,up,1,4.3
+2026-07-30,2026-07-31,failure: Phone OTP Verification,branch,Lagos Island,up,2,4.3
+2026-07-02,2026-07-02,failure: Employment & Income Details,branch,Port Harcourt,up,1,4.2
+2026-11-04,2026-11-04,failure: Employment & Income Details,branch,Lagos Island,up,1,4.2
+2026-08-25,2026-08-26,failure: Phone OTP Verification,branch,Jos,up,2,4.2
+2026-09-12,2026-09-12,failure: Repayment Mandate Setup,channel,Mobile App,up,1,4.2
+2026-06-02,2026-06-02,failure: Disbursement,overall,All,up,1,4.0

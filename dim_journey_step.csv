@@ -1,0 +1,11 @@
+step_key,step_name,journey_stage
+1,Session Start,Onboarding
+2,Phone OTP Verification,Onboarding
+3,BVN Verification,KYC
+4,NIN / ID Verification,KYC
+5,Employment & Income Details,Application
+6,Eligibility Check,Application
+7,Loan Offer Presented,Checkout
+8,Offer Accepted,Checkout
+9,Repayment Mandate Setup,Checkout
+10,Disbursement,Checkout
