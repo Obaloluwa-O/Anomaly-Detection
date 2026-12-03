@@ -1,9 +1,0 @@
-business_unit_code,business_unit_name,what_they_offer,typical_fit,daily_capacity_leads,target_contact_sla_hours,notification_email
-BU01,Call Centre Recovery,Outbound calls to re-engage customers who abandoned a self-service journey and help them finish it,Any self-service drop-off where the customer is still eligible or not yet assessed,400,4,callcentre.recovery@cdl-assessment.example
-BU02,Telesales,Negotiates a revised loan amount or tenor with customers who declined or ignored an offer,Customers who saw an offer but did not accept it,150,8,telesales@cdl-assessment.example
-BU03,Field Sales (Branch Agents),"In-person help with documents, ID verification and employer letters at the nearest branch",KYC or document issues that need face-to-face support,120,24,fieldsales@cdl-assessment.example
-BU04,Digital Support,"Fixes technical failures: OTP delivery, BVN/NIN service errors, mandate and payout failures",Drop-offs caused by a system error code,300,2,digital.support@cdl-assessment.example
-BU05,Insurance,"Credit life, health and device insurance products",Declined or ineligible customers with marketing consent,200,48,insurance@cdl-assessment.example
-BU06,Pension (Financial Inclusion),Micro-pension account opening for informal and private-sector workers,"Declined customers, especially self-employed or employer-not-listed, with marketing consent",150,48,pension@cdl-assessment.example
-BU07,Savings & Investments,Target savings and fixed deposits to build a relationship and future eligibility,Declined customers with marketing consent,200,48,savings@cdl-assessment.example
-BU08,Top-Up Desk,Dedicated desk for existing customers taking a top-up on a running loan,Repeat customers who drop off at any step,80,4,topup.desk@cdl-assessment.example

@@ -1,5 +1,0 @@
-channel_key,channel_name,channel_type
-1,USSD,Self-service
-2,Mobile App,Self-service
-3,Web,Self-service
-4,Agent-Assisted,Assisted

@@ -1,6 +1,0 @@
-batch_id,unusual_type,detail,notify_team_code,notify_team
-1,Error concentration,ELIG_BUREAU_DECLINE: 4 occurrences,BU04,Digital Support
-1,Error concentration,ELIG_DTI_EXCEEDED: 6 occurrences,BU04,Digital Support
-1,Error concentration,OTP_EXPIRED: 3 occurrences,BU04,Digital Support
-1,Error concentration,USSD_SESSION_TIMEOUT: 7 occurrences,BU04,Digital Support
-1,KYC failure spike,5 BVN/NIN verification failures,BU03,Field Sales (Branch Agents)
