@@ -1,0 +1,12 @@
+batch_id,unusual_type,detail,notify_team_code,notify_team
+3,Error concentration,BVN_DETAILS_MISMATCH: 7 occurrences,BU04,Digital Support
+3,Error concentration,ELIG_BUREAU_DECLINE: 11 occurrences,BU04,Digital Support
+3,Error concentration,ELIG_DTI_EXCEEDED: 8 occurrences,BU04,Digital Support
+3,Error concentration,ELIG_EMPLOYER_NOT_LISTED: 9 occurrences,BU04,Digital Support
+3,Error concentration,ID_IMAGE_UNREADABLE: 6 occurrences,BU04,Digital Support
+3,Error concentration,MANDATE_SETUP_TIMEOUT: 4 occurrences,BU04,Digital Support
+3,Error concentration,NIN_NOT_FOUND: 3 occurrences,BU04,Digital Support
+3,Error concentration,OTP_EXPIRED: 5 occurrences,BU04,Digital Support
+3,Error concentration,OTP_NOT_DELIVERED: 24 occurrences,BU04,Digital Support
+3,Error concentration,USSD_SESSION_TIMEOUT: 4 occurrences,BU04,Digital Support
+3,KYC failure spike,18 BVN/NIN verification failures,BU03,Field Sales (Branch Agents)

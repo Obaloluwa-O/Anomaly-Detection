@@ -1,0 +1,253 @@
+<!doctype html><meta charset='utf-8'><title>Anomaly report: June to November 2026</title><style>body{font-family:Arial,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1f2933}table{border-collapse:collapse;width:100%;font-size:13px}td,th{border:1px solid #d9dde3;padding:6px;text-align:left}th{background:#f1f3f5}h2{margin-top:28px;font-size:18px}</style><h1>Anomaly report: June to November 2026</h1><p><b>Method.</b> Volumes are compared with an expected value from weekday and month-end window. Rates are compared with the segment's own usual rate, allowing for sample size, on 1-day and 7-day windows (flag at |z| of 4 or more). Agents are also compared with peers, and weekly series are scanned for lasting level shifts.</p><h2>Mobile App BVN failures, 14-21 October</h2><p><b>What:</b> Failure rate 20.5% vs 8.9% otherwise. Service timeouts were 14.7% of attempts vs 1.6%.</p><p><b>Likely cause:</b> Likely a BVN verification service or app integration outage.</p><p><b>Action:</b> Check provider and app release logs; add retry and a timeout alert; call back affected customers.</p><h2>Agent AG-017 (Ilorin), whole period</h2><p><b>What:</b> Conversion 86.8% vs 42.2% for other agents; 64% of applications between 20:00 and 06:00 vs 15%; median 10.5s per step vs 68.8s.</p><p><b>Likely cause:</b> Pattern is consistent with scripted entry, shared credentials or fabricated applications. Not proof of wrongdoing.</p><p><b>Action:</b> Refer to Risk/Internal Audit: verify customers, device and login logs, and repayment performance.</p><h2>Web improvement from about 31 August</h2><p><b>What:</b> Web conversion 29.0% before vs 36.6% after; see the level-shift table for the steps.</p><p><b>Likely cause:</b> Likely a Web release or vendor fix. This is a good change.</p><p><b>Action:</b> Confirm what shipped; consider the same change for Mobile App and USSD; use the new level as the Web baseline.</p><h2>Agent AG-025, 2026-11</h2><p><b>What:</b> 14 of 16 disbursed (88%) vs 46% for other agents.</p><p><b>Likely cause:</b> Cause unknown; small sample. Could be a campaign, an employer group, or a control issue.</p><p><b>Action:</b> Watch list: sample-check these loans.</p><h2>Level shifts</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>channel</th>
+      <th>step</th>
+      <th>from_week</th>
+      <th>before</th>
+      <th>after</th>
+      <th>z</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Web</td>
+      <td>BVN Verification</td>
+      <td>2026-09-07</td>
+      <td>0.092</td>
+      <td>0.048</td>
+      <td>4.934</td>
+    </tr>
+    <tr>
+      <td>Web</td>
+      <td>NIN / ID Verification</td>
+      <td>2026-08-31</td>
+      <td>0.108</td>
+      <td>0.064</td>
+      <td>4.331</td>
+    </tr>
+    <tr>
+      <td>Web</td>
+      <td>Phone OTP Verification</td>
+      <td>2026-08-31</td>
+      <td>0.119</td>
+      <td>0.053</td>
+      <td>7.802</td>
+    </tr>
+  </tbody>
+</table><h2>Other daily flags</h2><p>Short, isolated flags with no clear pattern. With thousands of tests some are expected by chance, so treat them as monitor-only.</p><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>start</th>
+      <th>end</th>
+      <th>metric</th>
+      <th>dimension</th>
+      <th>segment</th>
+      <th>direction</th>
+      <th>flags</th>
+      <th>peak_z</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-07-23</td>
+      <td>2026-07-23</td>
+      <td>failure: Phone OTP Verification</td>
+      <td>branch</td>
+      <td>Ibadan</td>
+      <td>up</td>
+      <td>1</td>
+      <td>6.1</td>
+    </tr>
+    <tr>
+      <td>2026-10-17</td>
+      <td>2026-10-17</td>
+      <td>failure: Phone OTP Verification</td>
+      <td>branch</td>
+      <td>Port Harcourt</td>
+      <td>up</td>
+      <td>1</td>
+      <td>6.0</td>
+    </tr>
+    <tr>
+      <td>2026-11-18</td>
+      <td>2026-11-18</td>
+      <td>failure: Employment &amp; Income Details</td>
+      <td>branch</td>
+      <td>Ibadan</td>
+      <td>up</td>
+      <td>1</td>
+      <td>5.9</td>
+    </tr>
+    <tr>
+      <td>2026-08-29</td>
+      <td>2026-08-29</td>
+      <td>failure: Phone OTP Verification</td>
+      <td>branch</td>
+      <td>Lekki</td>
+      <td>up</td>
+      <td>1</td>
+      <td>5.4</td>
+    </tr>
+    <tr>
+      <td>2026-07-08</td>
+      <td>2026-07-09</td>
+      <td>failure: Disbursement</td>
+      <td>branch</td>
+      <td>Ikeja</td>
+      <td>up</td>
+      <td>2</td>
+      <td>4.8</td>
+    </tr>
+    <tr>
+      <td>2026-09-16</td>
+      <td>2026-09-16</td>
+      <td>failure: Phone OTP Verification</td>
+      <td>channel</td>
+      <td>USSD</td>
+      <td>up</td>
+      <td>1</td>
+      <td>4.7</td>
+    </tr>
+    <tr>
+      <td>2026-09-11</td>
+      <td>2026-09-11</td>
+      <td>failure: Phone OTP Verification</td>
+      <td>channel</td>
+      <td>Mobile App</td>
+      <td>up</td>
+      <td>1</td>
+      <td>4.6</td>
+    </tr>
+    <tr>
+      <td>2026-08-31</td>
+      <td>2026-08-31</td>
+      <td>failure: BVN Verification</td>
+      <td>channel</td>
+      <td>Web</td>
+      <td>up</td>
+      <td>1</td>
+      <td>4.5</td>
+    </tr>
+    <tr>
+      <td>2026-06-29</td>
+      <td>2026-06-30</td>
+      <td>failure: Disbursement</td>
+      <td>channel</td>
+      <td>Mobile App</td>
+      <td>up</td>
+      <td>2</td>
+      <td>4.5</td>
+    </tr>
+    <tr>
+      <td>2026-10-28</td>
+      <td>2026-10-28</td>
+      <td>failure: Phone OTP Verification</td>
+      <td>branch</td>
+      <td>Kaduna</td>
+      <td>up</td>
+      <td>1</td>
+      <td>4.5</td>
+    </tr>
+    <tr>
+      <td>2026-07-10</td>
+      <td>2026-07-11</td>
+      <td>failure: Phone OTP Verification</td>
+      <td>channel</td>
+      <td>Web</td>
+      <td>up</td>
+      <td>2</td>
+      <td>4.4</td>
+    </tr>
+    <tr>
+      <td>2026-11-29</td>
+      <td>2026-11-29</td>
+      <td>applications</td>
+      <td>channel</td>
+      <td>Agent-Assisted</td>
+      <td>up</td>
+      <td>1</td>
+      <td>4.4</td>
+    </tr>
+    <tr>
+      <td>2026-11-20</td>
+      <td>2026-11-20</td>
+      <td>applications</td>
+      <td>branch</td>
+      <td>Ilorin</td>
+      <td>up</td>
+      <td>1</td>
+      <td>4.3</td>
+    </tr>
+    <tr>
+      <td>2026-08-28</td>
+      <td>2026-08-28</td>
+      <td>failure: Employment &amp; Income Details</td>
+      <td>branch</td>
+      <td>Port Harcourt</td>
+      <td>up</td>
+      <td>1</td>
+      <td>4.3</td>
+    </tr>
+    <tr>
+      <td>2026-07-30</td>
+      <td>2026-07-31</td>
+      <td>failure: Phone OTP Verification</td>
+      <td>branch</td>
+      <td>Lagos Island</td>
+      <td>up</td>
+      <td>2</td>
+      <td>4.3</td>
+    </tr>
+    <tr>
+      <td>2026-07-02</td>
+      <td>2026-07-02</td>
+      <td>failure: Employment &amp; Income Details</td>
+      <td>branch</td>
+      <td>Port Harcourt</td>
+      <td>up</td>
+      <td>1</td>
+      <td>4.2</td>
+    </tr>
+    <tr>
+      <td>2026-11-04</td>
+      <td>2026-11-04</td>
+      <td>failure: Employment &amp; Income Details</td>
+      <td>branch</td>
+      <td>Lagos Island</td>
+      <td>up</td>
+      <td>1</td>
+      <td>4.2</td>
+    </tr>
+    <tr>
+      <td>2026-08-25</td>
+      <td>2026-08-26</td>
+      <td>failure: Phone OTP Verification</td>
+      <td>branch</td>
+      <td>Jos</td>
+      <td>up</td>
+      <td>2</td>
+      <td>4.2</td>
+    </tr>
+    <tr>
+      <td>2026-09-12</td>
+      <td>2026-09-12</td>
+      <td>failure: Repayment Mandate Setup</td>
+      <td>channel</td>
+      <td>Mobile App</td>
+      <td>up</td>
+      <td>1</td>
+      <td>4.2</td>
+    </tr>
+    <tr>
+      <td>2026-06-02</td>
+      <td>2026-06-02</td>
+      <td>failure: Disbursement</td>
+      <td>overall</td>
+      <td>All</td>
+      <td>up</td>
+      <td>1</td>
+      <td>4.0</td>
+    </tr>
+  </tbody>
+</table>
